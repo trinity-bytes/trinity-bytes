@@ -75,108 +75,108 @@
     40%, 100% { opacity: 0; transform: scale(0.6) rotate(14deg); }
   }
   @keyframes mpos0 {
-    0% { transform: translate(215.63px, 31.49px) rotate(162.89deg); }
-    20% { transform: translate(708.74px, 53.85px) rotate(171.26deg); }
-    40% { transform: translate(674.82px, 26.04px) rotate(159.44deg); }
-    60% { transform: translate(645.75px, 2.7px) rotate(153.1deg); }
-    80% { transform: translate(485.79px, 34.72px) rotate(171.51deg); }
-    100% { transform: translate(215.63px, 31.49px) rotate(162.89deg); }
+    0% { transform: translate(514.89px, 35.42px) rotate(158.18deg); }
+    20% { transform: translate(217.78px, 22.88px) rotate(160.13deg); }
+    40% { transform: translate(731.73px, 25.64px) rotate(157.77deg); }
+    60% { transform: translate(647.94px, 43.24px) rotate(157.34deg); }
+    80% { transform: translate(278.14px, 16.64px) rotate(160.2deg); }
+    100% { transform: translate(514.89px, 35.42px) rotate(158.18deg); }
   }
   @keyframes mfly0 {
     0% { opacity: 0; transform: translateX(0); }
-    1.36% { opacity: 1; }
-    6.22% { opacity: 1; }
-    11.31%, 100% { opacity: 0; transform: translateX(277.11px); }
+    1.42% { opacity: 1; }
+    6.52% { opacity: 1; }
+    11.86%, 100% { opacity: 0; transform: translateX(207.67px); }
   }
   @keyframes mtail0 {
     0% { transform: scaleX(0.15); }
-    3.96% { transform: scaleX(1); }
-    6.78% { transform: scaleX(1); }
-    11.31%, 100% { transform: scaleX(0.25); }
+    4.15% { transform: scaleX(1); }
+    7.12% { transform: scaleX(1); }
+    11.86%, 100% { transform: scaleX(0.25); }
   }
   @keyframes mhead0 {
     0% { transform: scale(0.5); }
-    2.26% { transform: scale(1); }
-    7.91% { transform: scale(1.5); }
-    11.31%, 100% { transform: scale(0.3); }
+    2.37% { transform: scale(1); }
+    8.3% { transform: scale(1.5); }
+    11.86%, 100% { transform: scale(0.3); }
   }
   @keyframes mpos1 {
-    0% { transform: translate(239.73px, 2.93px) rotate(147.23deg); }
-    20% { transform: translate(592px, 7.07px) rotate(154.69deg); }
-    40% { transform: translate(523.85px, 46.4px) rotate(166.81deg); }
-    60% { transform: translate(703.74px, 11.41px) rotate(161.67deg); }
-    80% { transform: translate(645.43px, 0.94px) rotate(146.97deg); }
-    100% { transform: translate(239.73px, 2.93px) rotate(147.23deg); }
+    0% { transform: translate(281.62px, 35.28px) rotate(146.48deg); }
+    20% { transform: translate(453.37px, 36.2px) rotate(146.61deg); }
+    40% { transform: translate(765.39px, 35.17px) rotate(152.52deg); }
+    60% { transform: translate(516.14px, 1.54px) rotate(161.3deg); }
+    80% { transform: translate(731.41px, 14.15px) rotate(153.98deg); }
+    100% { transform: translate(281.62px, 35.28px) rotate(146.48deg); }
   }
   @keyframes mfly1 {
     0% { opacity: 0; transform: translateX(0); }
-    1.18% { opacity: 1; }
-    5.39% { opacity: 1; }
-    9.8%, 100% { opacity: 0; transform: translateX(214.74px); }
+    1.34% { opacity: 1; }
+    6.13% { opacity: 1; }
+    11.15%, 100% { opacity: 0; transform: translateX(221.62px); }
   }
   @keyframes mtail1 {
     0% { transform: scaleX(0.15); }
-    3.43% { transform: scaleX(1); }
-    5.88% { transform: scaleX(1); }
-    9.8%, 100% { transform: scaleX(0.25); }
+    3.9% { transform: scaleX(1); }
+    6.69% { transform: scaleX(1); }
+    11.15%, 100% { transform: scaleX(0.25); }
   }
   @keyframes mhead1 {
     0% { transform: scale(0.5); }
-    1.96% { transform: scale(1); }
-    6.86% { transform: scale(1.5); }
-    9.8%, 100% { transform: scale(0.3); }
+    2.23% { transform: scale(1); }
+    7.8% { transform: scale(1.5); }
+    11.15%, 100% { transform: scale(0.3); }
   }
   @keyframes mpos2 {
-    0% { transform: translate(657.32px, 22.15px) rotate(150.47deg); }
-    20% { transform: translate(509.53px, 8.1px) rotate(160.51deg); }
-    40% { transform: translate(692.2px, 18.56px) rotate(149.6deg); }
-    60% { transform: translate(283.46px, 16.21px) rotate(163.78deg); }
-    80% { transform: translate(402.23px, 8.27px) rotate(147.69deg); }
-    100% { transform: translate(657.32px, 22.15px) rotate(150.47deg); }
+    0% { transform: translate(499.35px, 29.04px) rotate(159.79deg); }
+    20% { transform: translate(426.68px, 41.13px) rotate(168.12deg); }
+    40% { transform: translate(736.72px, 46.81px) rotate(163.22deg); }
+    60% { transform: translate(475.74px, 4.82px) rotate(147.14deg); }
+    80% { transform: translate(768.31px, -5.22px) rotate(164.77deg); }
+    100% { transform: translate(499.35px, 29.04px) rotate(159.79deg); }
   }
   @keyframes mfly2 {
     0% { opacity: 0; transform: translateX(0); }
-    0.96% { opacity: 1; }
-    4.4% { opacity: 1; }
-    8.01%, 100% { opacity: 0; transform: translateX(212.71px); }
+    0.71% { opacity: 1; }
+    3.24% { opacity: 1; }
+    5.89%, 100% { opacity: 0; transform: translateX(176.05px); }
   }
   @keyframes mtail2 {
     0% { transform: scaleX(0.15); }
-    2.8% { transform: scaleX(1); }
-    4.8% { transform: scaleX(1); }
-    8.01%, 100% { transform: scaleX(0.25); }
+    2.06% { transform: scaleX(1); }
+    3.54% { transform: scaleX(1); }
+    5.89%, 100% { transform: scaleX(0.25); }
   }
   @keyframes mhead2 {
     0% { transform: scale(0.5); }
-    1.6% { transform: scale(1); }
-    5.6% { transform: scale(1.5); }
-    8.01%, 100% { transform: scale(0.3); }
+    1.18% { transform: scale(1); }
+    4.13% { transform: scale(1.5); }
+    5.89%, 100% { transform: scale(0.3); }
   }
   @keyframes mpos3 {
-    0% { transform: translate(526.39px, 4.35px) rotate(154.89deg); }
-    20% { transform: translate(553.8px, 22.65px) rotate(165.8deg); }
-    40% { transform: translate(669.74px, 42.15px) rotate(170.69deg); }
-    60% { transform: translate(707.17px, 36.32px) rotate(148.06deg); }
-    80% { transform: translate(674.16px, 13.68px) rotate(161.46deg); }
-    100% { transform: translate(526.39px, 4.35px) rotate(154.89deg); }
+    0% { transform: translate(635.16px, 47.76px) rotate(164.26deg); }
+    20% { transform: translate(463.99px, 42.46px) rotate(164.13deg); }
+    40% { transform: translate(316.51px, 25.42px) rotate(157.03deg); }
+    60% { transform: translate(626.76px, 2.7px) rotate(162.82deg); }
+    80% { transform: translate(412.91px, 19.94px) rotate(153.87deg); }
+    100% { transform: translate(635.16px, 47.76px) rotate(164.26deg); }
   }
   @keyframes mfly3 {
     0% { opacity: 0; transform: translateX(0); }
-    0.66% { opacity: 1; }
-    3.04% { opacity: 1; }
-    5.53%, 100% { opacity: 0; transform: translateX(294.86px); }
+    0.53% { opacity: 1; }
+    2.45% { opacity: 1; }
+    4.45%, 100% { opacity: 0; transform: translateX(288.6px); }
   }
   @keyframes mtail3 {
     0% { transform: scaleX(0.15); }
-    1.94% { transform: scaleX(1); }
-    3.32% { transform: scaleX(1); }
-    5.53%, 100% { transform: scaleX(0.25); }
+    1.56% { transform: scaleX(1); }
+    2.67% { transform: scaleX(1); }
+    4.45%, 100% { transform: scaleX(0.25); }
   }
   @keyframes mhead3 {
     0% { transform: scale(0.5); }
-    1.11% { transform: scale(1); }
-    3.87% { transform: scale(1.5); }
-    5.53%, 100% { transform: scale(0.3); }
+    0.89% { transform: scale(1); }
+    3.12% { transform: scale(1.5); }
+    4.45%, 100% { transform: scale(0.3); }
   }
   @media (prefers-reduced-motion: reduce) {
     .tw, .sparkle, .mpos, .meteor, .mpart { animation: none !important; }
@@ -554,42 +554,43 @@
   <rect x="748.5" y="77.5" width="11" height="11" rx="2.5" fill="#52476a"/><rect x="748.5" y="77.5" width="11" height="11" rx="2.5" class="tw s1" fill="#cba6f7" style="animation-name:tw1;animation-duration:5.3s;animation-delay:-3.6s"/>
   <rect x="748.5" y="91.5" width="11" height="11" rx="2.5" fill="#52476a"/><rect x="748.5" y="91.5" width="11" height="11" rx="2.5" class="tw s1" fill="#cba6f7" style="animation-name:tw0;animation-duration:5.82s;animation-delay:-3.57s"/>
   <rect x="748.5" y="105.5" width="11" height="11" rx="2.5" fill="#313244"/>
-  <g class="mpos" style="animation-name:mpos0;animation-duration:48.5s;animation-delay:-6.74s"><g class="meteor" style="animation-name:mfly0;animation-duration:9.7s;animation-delay:-6.74s">
-    <g class="mpart" style="animation-name:mtail0;animation-duration:9.7s;animation-delay:-6.74s">
-      <path d="M0 -1.1C-19.08 -0.88 -49.61 -0.28 -76.32 0C-49.61 0.28 -19.08 0.88 0 1.1Z" fill="url(#trail0)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
-      <path d="M0 -1.1C-19.08 -0.88 -49.61 -0.28 -76.32 0C-49.61 0.28 -19.08 0.88 0 1.1Z" fill="url(#trail0)"/>
+  <rect x="748.5" y="119.5" width="11" height="11" rx="2.5" fill="#313244"/>
+  <g class="mpos" style="animation-name:mpos0;animation-duration:48.5s;animation-delay:-3.66s"><g class="meteor" style="animation-name:mfly0;animation-duration:9.7s;animation-delay:-3.66s">
+    <g class="mpart" style="animation-name:mtail0;animation-duration:9.7s;animation-delay:-3.66s">
+      <path d="M0 -1.1C-22.44 -0.88 -58.36 -0.28 -89.78 0C-58.36 0.28 -22.44 0.88 0 1.1Z" fill="url(#trail0)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
+      <path d="M0 -1.1C-22.44 -0.88 -58.36 -0.28 -89.78 0C-58.36 0.28 -22.44 0.88 0 1.1Z" fill="url(#trail0)"/>
     </g>
-    <g class="mpart" style="animation-name:mhead0;animation-duration:9.7s;animation-delay:-6.74s">
+    <g class="mpart" style="animation-name:mhead0;animation-duration:9.7s;animation-delay:-3.66s">
       <circle r="2.6" fill="#f5e0dc" filter="url(#mblur)" opacity="0.8"/>
       <circle r="1.2" fill="#f5e0dc"/>
     </g>
   </g></g>
-  <g class="mpos" style="animation-name:mpos1;animation-duration:66.5s;animation-delay:-0.09s"><g class="meteor" style="animation-name:mfly1;animation-duration:13.3s;animation-delay:-0.09s">
-    <g class="mpart" style="animation-name:mtail1;animation-duration:13.3s;animation-delay:-0.09s">
-      <path d="M0 -1.1C-22.31 -0.88 -58.01 -0.28 -89.24 0C-58.01 0.28 -22.31 0.88 0 1.1Z" fill="url(#trail1)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
-      <path d="M0 -1.1C-22.31 -0.88 -58.01 -0.28 -89.24 0C-58.01 0.28 -22.31 0.88 0 1.1Z" fill="url(#trail1)"/>
+  <g class="mpos" style="animation-name:mpos1;animation-duration:66.5s;animation-delay:-6.52s"><g class="meteor" style="animation-name:mfly1;animation-duration:13.3s;animation-delay:-6.52s">
+    <g class="mpart" style="animation-name:mtail1;animation-duration:13.3s;animation-delay:-6.52s">
+      <path d="M0 -1.1C-18.46 -0.88 -47.99 -0.28 -73.83 0C-47.99 0.28 -18.46 0.88 0 1.1Z" fill="url(#trail1)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
+      <path d="M0 -1.1C-18.46 -0.88 -47.99 -0.28 -73.83 0C-47.99 0.28 -18.46 0.88 0 1.1Z" fill="url(#trail1)"/>
     </g>
-    <g class="mpart" style="animation-name:mhead1;animation-duration:13.3s;animation-delay:-0.09s">
+    <g class="mpart" style="animation-name:mhead1;animation-duration:13.3s;animation-delay:-6.52s">
       <circle r="2.6" fill="#b4befe" filter="url(#mblur)" opacity="0.8"/>
       <circle r="1.2" fill="#f5e0dc"/>
     </g>
   </g></g>
-  <g class="mpos" style="animation-name:mpos2;animation-duration:89.5s;animation-delay:-1.33s"><g class="meteor" style="animation-name:mfly2;animation-duration:17.9s;animation-delay:-1.33s">
-    <g class="mpart" style="animation-name:mtail2;animation-duration:17.9s;animation-delay:-1.33s">
-      <path d="M0 -1.1C-16.07 -0.88 -41.78 -0.28 -64.28 0C-41.78 0.28 -16.07 0.88 0 1.1Z" fill="url(#trail2)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
-      <path d="M0 -1.1C-16.07 -0.88 -41.78 -0.28 -64.28 0C-41.78 0.28 -16.07 0.88 0 1.1Z" fill="url(#trail2)"/>
+  <g class="mpos" style="animation-name:mpos2;animation-duration:89.5s;animation-delay:-13.5s"><g class="meteor" style="animation-name:mfly2;animation-duration:17.9s;animation-delay:-13.5s">
+    <g class="mpart" style="animation-name:mtail2;animation-duration:17.9s;animation-delay:-13.5s">
+      <path d="M0 -1.1C-21.58 -0.88 -56.11 -0.28 -86.32 0C-56.11 0.28 -21.58 0.88 0 1.1Z" fill="url(#trail2)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
+      <path d="M0 -1.1C-21.58 -0.88 -56.11 -0.28 -86.32 0C-56.11 0.28 -21.58 0.88 0 1.1Z" fill="url(#trail2)"/>
     </g>
-    <g class="mpart" style="animation-name:mhead2;animation-duration:17.9s;animation-delay:-1.33s">
+    <g class="mpart" style="animation-name:mhead2;animation-duration:17.9s;animation-delay:-13.5s">
       <circle r="2.6" fill="#89dceb" filter="url(#mblur)" opacity="0.8"/>
       <circle r="1.2" fill="#f5e0dc"/>
     </g>
   </g></g>
-  <g class="mpos" style="animation-name:mpos3;animation-duration:115.5s;animation-delay:-14.29s"><g class="meteor" style="animation-name:mfly3;animation-duration:23.1s;animation-delay:-14.29s">
-    <g class="mpart" style="animation-name:mtail3;animation-duration:23.1s;animation-delay:-14.29s">
-      <path d="M0 -1.1C-21.65 -0.88 -56.28 -0.28 -86.59 0C-56.28 0.28 -21.65 0.88 0 1.1Z" fill="url(#trail3)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
-      <path d="M0 -1.1C-21.65 -0.88 -56.28 -0.28 -86.59 0C-56.28 0.28 -21.65 0.88 0 1.1Z" fill="url(#trail3)"/>
+  <g class="mpos" style="animation-name:mpos3;animation-duration:115.5s;animation-delay:-15.85s"><g class="meteor" style="animation-name:mfly3;animation-duration:23.1s;animation-delay:-15.85s">
+    <g class="mpart" style="animation-name:mtail3;animation-duration:23.1s;animation-delay:-15.85s">
+      <path d="M0 -1.1C-21.71 -0.88 -56.46 -0.28 -86.85 0C-56.46 0.28 -21.71 0.88 0 1.1Z" fill="url(#trail3)" transform="scale(1 2.6)" filter="url(#mblur)" opacity="0.5"/>
+      <path d="M0 -1.1C-21.71 -0.88 -56.46 -0.28 -86.85 0C-56.46 0.28 -21.71 0.88 0 1.1Z" fill="url(#trail3)"/>
     </g>
-    <g class="mpart" style="animation-name:mhead3;animation-duration:23.1s;animation-delay:-14.29s">
+    <g class="mpart" style="animation-name:mhead3;animation-duration:23.1s;animation-delay:-15.85s">
       <circle r="2.6" fill="#f5c2e7" filter="url(#mblur)" opacity="0.8"/>
       <circle r="1.2" fill="#f5e0dc"/>
     </g>
